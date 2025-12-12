@@ -31,12 +31,14 @@
 ## Способ запуска тестов
 
 - Для запуска модульных тестов используйте одну из команд:
-   ```bash
-# Если установлен pytest
-   python -m pytest tests/ -v
 
-# Или через unittest (встроен в Python)
-    python -m unittest tests/test_logic.py -v
+1. Если установлен pytest:
+   ```bash
+   python -m pytest tests/ -v
+   
+2. Или через unittest (встроен в Python):
+   ```bash
+   python -m unittest tests/test_logic.py -v
 
 Тесты проверяют корректность работы функций из модуля logic.py.
 
